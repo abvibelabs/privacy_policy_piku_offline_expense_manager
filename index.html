@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Piku</title>
+  <style>
+    :root {
+      --bg-top: #fdf4f5;
+      --bg-mid: #f6f0ff;
+      --bg-bottom: #eef2ff;
+      --card: rgba(255, 255, 255, 0.92);
+      --navy: #1d1b3a;
+      --muted: #5f607d;
+      --purple: #6b4ce6;
+      --purple-soft: #ede9fe;
+      --border: rgba(107, 76, 230, 0.14);
+      --green: #0f9d58;
+      --green-soft: #e6f6ee;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--navy);
+      line-height: 1.65;
+      background: linear-gradient(160deg, var(--bg-top) 0%, var(--bg-mid) 50%, var(--bg-bottom) 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid #fff;
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(29, 27, 58, 0.06);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--purple-soft);
+      color: var(--purple);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.2;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .meta {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .summary-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid #fff;
+      border-radius: 20px;
+      padding: 24px 28px;
+      box-shadow: 0 8px 24px rgba(29, 27, 58, 0.04);
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--purple);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--navy);
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: var(--purple-soft);
+      color: var(--purple);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    a {
+      color: var(--purple);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-card {
+      background: var(--purple-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 20px 14px 48px; }
+      header, section { padding: 20px 18px; border-radius: 18px; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Privacy Policy</div>
+      <h1>Privacy Policy for Piku</h1>
+      <p class="meta"><strong>App Package:</strong> <code>com.abvibelabs.piku</code> &nbsp;&bull;&nbsp; <strong>Last updated:</strong> December 29, 2026</p>
+      <p>Piku (&ldquo;Piku&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is a personal finance tracking application designed with an offline-first, single-user approach. This Privacy Policy explains what data Piku handles, how it is stored on your device, the permissions it requests, and what control you have over your data.</p>
+      <div class="summary-strip">
+        <span class="pill">100% On-Device Storage</span>
+        <span class="pill">No Cloud Accounts</span>
+        <span class="pill">No Ads or Tracking</span>
+        <span class="pill">User-Controlled Backups</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Data Collection and Storage</h2>
+      <h3>Local Storage Only</h3>
+      <p>Piku is designed to operate locally on your device. Your financial information&mdash;including transactions, income, expenses, investments, budgets, categories, learned SMS rules, and app preferences&mdash;is stored solely on your device using an on-device SQLite (Room) database and Android Preferences DataStore.</p>
+
+      <h3>No Cloud Storage, No Google Auto Backup, No User Accounts</h3>
+      <p>Piku does not require you to create a cloud account and does not maintain a cloud database.</p>
+      <ul>
+        <li>Your financial records are <strong>never</strong> uploaded to Piku&rsquo;s servers or synchronized to a Piku cloud service.</li>
+        <li>Android automatic cloud backup (<code>android:allowBackup="false"</code>) is disabled so your local financial database is never automatically backed up to cloud backup services without your explicit action. Backups happen only when you manually initiate a JSON or CSV export.</li>
+      </ul>
+
+      <h3>No Analytics or Advertising Tracking</h3>
+      <p>Piku does not use third-party advertising SDKs, behavioral analytics SDKs, tracking pixels, or marketing trackers to monitor your activity within the app. We do not track what you spend money on or build advertising profiles based on your financial activity.</p>
+    </section>
+
+    <section>
+      <h2>2. Internet and Third-Party Services</h2>
+      <p>Piku&rsquo;s core financial tracking functionality works completely offline without an Internet connection. Piku does not transmit your financial records or SMS messages to any remote server.</p>
+
+      <h3>Email Feedback (<code>mailto:</code>)</h3>
+      <p>If you choose to submit feedback using <strong>Send Feedback</strong> in Settings, Piku prepares a <code>mailto:</code> intent to open your device&rsquo;s email app addressed to <a href="mailto:abvibelabs@gmail.com">abvibelabs@gmail.com</a> with your typed feedback and app version. Nothing is sent automatically; you review and choose whether to send the email in your own email client.</p>
+    </section>
+
+    <section>
+      <h2>3. Permissions and Device Access</h2>
+      <p>Piku requests only the permissions required for specific local features. All permissions are optional unless needed for the feature you enable.</p>
+
+      <h3>SMS Access (<code>READ_SMS</code> &amp; <code>RECEIVE_SMS</code>) &mdash; Optional</h3>
+      <p>When you explicitly opt in to <strong>Auto-Read Bank SMS</strong> (during onboarding or via the <strong>Auto-Read Bank SMS</strong> switch in Settings), Piku requests <code>READ_SMS</code> and <code>RECEIVE_SMS</code> after displaying a prominent in-app disclosure:</p>
+      <ul>
+        <li><strong>Bank, UPI, and card transaction alerts only:</strong> Piku parses only financial transaction alerts (debit, credit, UPI, card, net banking, and investment alerts) to extract transaction metadata such as merchant name, amount, transaction type, payment mode, currency, account suffix, and date.</li>
+        <li><strong>OTP, PIN, and security rejection:</strong> Messages containing OTPs, one-time passwords, PINs, CVVs, verification codes, login codes, MPINs, or passwords are rejected <em>before</em> any extraction runs. Personal conversations and promotional messages are ignored.</li>
+        <li><strong>100% on-device processing &amp; zero uploads:</strong> All SMS parsing happens strictly locally on your device. No SMS content ever leaves your phone.</li>
+        <li><strong>Minimized retention of raw SMS text:</strong> Raw SMS bodies (<code>smsBody</code> in <code>pending_sms_transactions</code>) are held only temporarily while a detected alert awaits your review and are cleared (<code>NULL</code>) once the transaction is approved (<code>ADDED</code>) or auto-added (<code>AUTO_ADDED</code>). Raw SMS text is never copied into <code>TransactionEntity.notes</code>.</li>
+        <li><strong>Full user control:</strong> Auto-Read Bank SMS is off by default. You can disable it anytime via the <strong>Auto-Read Bank SMS</strong> toggle in Settings, revoke SMS permissions in Android system settings, ignore/delete pending SMS items, or erase all local records via <strong>Delete Account &amp; Data</strong>.</li>
+      </ul>
+
+      <h3>Notifications (<code>POST_NOTIFICATIONS</code>) &mdash; Optional</h3>
+      <p>Used on Android 13 and later to deliver local notifications, such as your scheduled daily expense reminder, when you enable reminders. You can turn reminders off in Piku Settings or in your Android device settings.</p>
+
+      <h3>Device Reboot (<code>RECEIVE_BOOT_COMPLETED</code>)</h3>
+      <p>Used after your device restarts to restore locally scheduled daily reminder alarms and, if <strong>Auto-Read Bank SMS</strong> is enabled and <code>READ_SMS</code> permission is granted, perform a graceful catch-up scan for recent bank/UPI alerts received while the device was restarting.</p>
+
+      <h3>Profile Photo &amp; File Import/Export (System Picker / SAF)</h3>
+      <ul>
+        <li><strong>Profile Photo:</strong> When updating your profile picture, Piku uses Android&rsquo;s system photo picker (<code>PickVisualMedia</code>) so you only grant access to the single image you select. Piku does not request <code>CAMERA</code> permission.</li>
+        <li><strong>Data Import &amp; Export:</strong> When you explicitly choose to import or export data, Piku uses Android&rsquo;s Storage Access Framework (SAF) system file picker and accesses only the files you explicitly select.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Data Export and Portability</h2>
+      <p>Piku gives you full control over your financial data. Through <strong>Data &amp; Support</strong> in Settings, you can export your transactions, categories, and budgets in <strong>CSV</strong> or <strong>JSON</strong> format (including full local backup &amp; restore snapshots) to a location of your choice.</p>
+      <p>Once exported, those files are under your sole control. Piku does not control or have access to copies of files you save outside the app.</p>
+    </section>
+
+    <section>
+      <h2>5. Data Retention and Deletion</h2>
+      <p>Because Piku stores all data locally on your device, your records remain there until you delete them or uninstall the app.</p>
+
+      <h3>Delete Account &amp; Data</h3>
+      <p>Piku provides <strong>Delete Account &amp; Data</strong> in Settings, which permanently deletes all locally stored transactions, pending SMS records, learned rules, categories, budgets, profile data, and preferences on your device. Export any data you wish to keep before using this option.</p>
+
+      <h3>Uninstalling the App</h3>
+      <p>Uninstalling Piku removes the app&rsquo;s locally stored database and preferences from your device in accordance with Android&rsquo;s app-data handling. Any CSV or JSON files you previously exported outside the app remain where you saved them until you delete them.</p>
+    </section>
+
+    <section>
+      <h2>6. Security</h2>
+      <p>Piku&rsquo;s offline-first design keeps your financial records on your device rather than on external servers. You are responsible for maintaining the security of your device using screen locks, device encryption, and OS updates. No method of electronic storage is completely immune to risk.</p>
+    </section>
+
+    <section>
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>Piku is a general-audience personal finance utility and does not knowingly collect personal information from children or from users via any remote server.</p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy when Piku&rsquo;s features, permissions, or requirements change. When we make changes, we will update the <strong>Last updated</strong> date at the top of this policy.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>If you have questions about this Privacy Policy, Piku&rsquo;s permissions, or how your data is handled locally, contact us by email:</p>
+      <div class="contact-card">
+        <strong>Email:</strong> <a href="mailto:abvibelabs@gmail.com">abvibelabs@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      <strong>Piku</strong> &mdash; Offline-first personal finance tracking.
+    </footer>
+  </main>
+</body>
+</html>
